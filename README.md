@@ -19,6 +19,10 @@ On the Releases page, download `VORTA-Setup-<version>.exe` for Windows, the `.Ap
 
 Every version below 1.0.0 is a Beta. The middle number counts feature releases and the last number bug-fix releases (0.16.0, 0.16.1, 0.17.0).
 
+## Community
+
+Questions, ideas, found a bug, or just want to say hi? [Join the Discord](https://discord.gg/j48xA3tNkh).
+
 ## License
 
 VORTA is free to use, at home or at work, under the [VORTA Freeware License](LICENSE). Modding your own copy is welcome; re-uploading, rebranding or selling it is not. Software by others that comes with VORTA keeps its own license. Versions before 0.16.0 were released under the GNU GPL 3.0.
