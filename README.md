@@ -25,6 +25,6 @@ Questions, ideas, found a bug, or just want to say hi? [Join the Discord](https:
 
 ## License
 
-VORTA is free to use, at home or at work, under the [VORTA Freeware License](LICENSE). Modding your own copy is welcome; re-uploading, rebranding or selling it is not. Software by others that comes with VORTA keeps its own license. Versions before 0.16.0 were released under the GNU GPL 3.0.
+VORTA is free to use, at home or at work, under the [VORTA Freeware License](LICENSE). Modding your own copy is welcome; re-uploading, rebranding or selling it is not. From 0.19.0, **Count me as a VORTA user** is optional and off by default. You can preview the random ID before sending it and remove yourself later. Cloudflare processes connection details such as your IP address. The counter stores only a hash of the ID and the UTC date. Accepting the license leaves the counter off. Software by others that comes with VORTA keeps its own license. Versions before 0.16.0 were released under the GNU GPL 3.0.
 
 *Created by CorruptedVariant.*
