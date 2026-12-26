@@ -1,5 +1,5 @@
 VORTA Freeware License
-Version 1.0
+Version 1.1
 
 Copyright (c) 2026 Thomas Beree. All rights reserved.
 
@@ -11,6 +11,14 @@ packages, and everything in them that the author made. It doesn't cover the soft
 made by others that comes with VORTA: each of those parts stays under its own license
 (section 5). Earlier versions were released under the GNU General Public
 License v3.0, and the copies people already have of those versions stay under it.
+
+What changed in 1.1: VORTA 0.19.0 and later have an optional "Count me as a VORTA user"
+button in Settings, Updates. It is off unless you use it. It sends one random ID, so the
+author can see roughly how many people use VORTA, and nothing about you, your PC or how
+you use VORTA. You see exactly what is sent before you send it, and you can remove
+yourself again at any time. Cloudflare, which delivers it, sees your IP address like any
+website does, but the counter doesn't store it. Accepting this license does not turn it
+on, and versions before 0.19.0 don't have it. Nothing else in the license changed.
 
 0. Official copies only
 
